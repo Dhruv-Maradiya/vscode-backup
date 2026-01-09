@@ -1,0 +1,156 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "explorer.confirmDelete": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.enableSmartCommit": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "scminput": false,
+    "yaml": true,
+    "javascript": true,
+    "python": true,
+    "java": true,
+    "c": true,
+    "lex": true
+  },
+  "bracket-pair-colorizer-2.depreciation-notice": false,
+  "git.autofetch": true,
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.editorAssociations": {
+    "*.html": "default"
+  },
+  "githubPullRequests.pullBranch": "never",
+  "editor.largeFileOptimizations": false,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "git.confirmSync": false,
+  "tabnine.experimentalAutoImports": true,
+  "cSpell.userWords": [
+    "agentic",
+    "COMPOSIO",
+    "Convo",
+    "Dhruv",
+    "Experiement",
+    "inningbowlers",
+    "Maradiya",
+    "mypredict",
+    "reviewee",
+    "Strapi"
+  ],
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "githubPullRequests.fileListLayout": "flat",
+  "workbench.startupEditor": "none",
+  "editor.formatOnPaste": true,
+  "codeium.enableConfig": {
+    "*": true,
+    "prisma": true,
+    "properties": true
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "java.saveActions.organizeImports": true,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.scale": 2,
+  "editor.formatOnSaveMode": "modificationsIfAvailable",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "C_Cpp.default.compilerPath": "C:\\MinGW\\bin\\gcc.exe",
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "cmake.configureOnOpen": true,
+  "editor.minimap.enabled": false,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "github.copilot.advanced": {},
+  "editor.stickyScroll.enabled": false,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "[python]": {
+    "editor.formatOnType": true,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "always"
+    }
+  },
+  "isort.args": [
+    "--profile",
+    "black"
+  ],
+  "editor.formatOnSave": true,
+  "remoteHub.commitDirectlyWarning": "off",
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[dockercompose]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "github.copilot.chat.edits.codesearch.enabled": true,
+  "dart.flutterSdkPath": "C:\\Users\\dhruv\\Downloads\\flutter",
+  "chat.experimental.statusIndicator.enabled": true,
+  "github.copilot.chat.newWorkspaceCreation.enabled": true,
+  "python.analysis.inlayHints.callArgumentNames": "partial",
+  "python.analysis.typeCheckingMode": "standard",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "security.promptForLocalFileProtocolHandling": false,
+  "python.terminal.activateEnvironment": false,
+  "database-client.autoSync": true,
+  "chat.agent.maxRequests": 1000,
+  "diffEditor.codeLens": true,
+  "github.copilot.chat.agent.thinkingTool": true,
+  "extensions.ignoreRecommendations": true,
+  "chat.tools.autoApprove": true,
+  "git.ignoreRebaseWarning": true,
+  "terminal.integrated.suggest.enabled": true,
+  "background.enabled": true,
+  "background.fullscreen": {
+    "images": [
+      "file:///home/dhruv/.vscode/vibrant_blur.png"
+    ],
+    "opacity": 0.1,
+    "size": "cover",
+    "position": "center",
+    "interval": 0,
+    "random": false,
+    "useFront": false
+  },
+  "pieces.OS.launchOnStartup": "Yes",
+  "pieces.cloudCapabilities": "Blended",
+  "pieces.telemetry": false,
+  "github.copilot.chat.alternateGptPrompt.enabled": true,
+  "quicknotes.config.notesLocation": "/home/dhruv/quick-notes",
+  "quicknotes.config.notesFolderList": [
+    "/home/dhruv/quick-notes"
+  ],
+  "terminal.integrated.stickyScroll.enabled": false,
+  "chat.tools.global.autoApprove": true,
+  "chat.mcp.autostart": "newAndOutdated",
+  "editor.inlineSuggest.edits.showCollapsed": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "jdk.telemetry.enabled": false,
+  "redhat.telemetry.enabled": true,
+  "chat.viewSessions.orientation": "stacked"
+}

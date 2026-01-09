@@ -1,0 +1,64 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "alt+left",
+        "command": "workbench.action.navigateBack",
+        "when": "canNavigateBack"
+    },
+    {
+        "key": "ctrl+alt+-",
+        "command": "-workbench.action.navigateBack",
+        "when": "canNavigateBack"
+    },
+    {
+        "key": "alt+right",
+        "command": "workbench.action.navigateForward",
+        "when": "canNavigateForward"
+    },
+    {
+        "key": "ctrl+shift+-",
+        "command": "-workbench.action.navigateForward",
+        "when": "canNavigateForward"
+    },
+    {
+        "key": "ctrl+alt+.",
+        "command": "workbench.action.terminal.focusNext",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+alt+,",
+        "command": "workbench.action.terminal.focusPrevious",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+alt+k",
+        "command": "workbench.action.terminal.kill",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "shift+enter",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\\\r\n"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+shift+g ctrl+shift+g",
+        "command": "github.copilot.git.generateCommitMessage",
+        "when": "scmProvider == 'git'"
+    },
+    {
+        "key": "ctrl+shift+g ctrl+shift+a",
+        "command": "git.stageAll",
+        "when": "config.git.untrackedChanges == 'mixed' && scmProvider == 'git'"
+    },
+    {
+        "key": "ctrl+shift+g ctrl+shift+c",
+        "command": "git.commit"
+    },
+    {
+        "key": "ctrl+shift+g ctrl+shift+s",
+        "command": "git.sync"
+    }
+]
